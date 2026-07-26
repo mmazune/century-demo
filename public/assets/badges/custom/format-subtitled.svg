@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="40" viewBox="0 0 156 40" role="img" aria-labelledby="title">
+  <title id="title">Subtitled</title>
+  <rect width="156" height="40" rx="8" fill="#161616"/>
+  <rect x="14" y="13" width="128" height="14" rx="2" fill="none" stroke="#BCBCBC" stroke-opacity=".8"/>
+  <text x="78" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="800" fill="#fff">SUBTITLED</text>
+</svg>

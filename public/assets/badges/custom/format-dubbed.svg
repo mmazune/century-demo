@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="40" viewBox="0 0 136 40" role="img" aria-labelledby="title">
+  <title id="title">Dubbed</title>
+  <rect width="136" height="40" rx="8" fill="#161616"/>
+  <path d="M24 14v12m7-16v20m7-14v8" stroke="#FCD23A" stroke-width="3" stroke-linecap="round"/>
+  <text x="88" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#fff">DUBBED</text>
+</svg>

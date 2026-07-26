@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Century Cinemax movie poster placeholder</title>
+  <desc id="desc">Dark red and black fallback poster artwork.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#222"/>
+      <stop offset=".55" stop-color="#050505"/>
+      <stop offset="1" stop-color="#991316"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#g)"/>
+  <rect x="40" y="40" width="520" height="820" rx="22" fill="none" stroke="#fff" stroke-opacity=".14"/>
+  <path d="M112 644h376v18H112zm0 52h256v18H112z" fill="#FCD23A" opacity=".9"/>
+  <text x="300" y="392" text-anchor="middle" font-family="Arial, sans-serif" font-size="64" font-weight="800" fill="#fff">CENTURY</text>
+  <text x="300" y="456" text-anchor="middle" font-family="Arial, sans-serif" font-size="46" font-weight="800" fill="#C2191C">CINEMAX</text>
+</svg>

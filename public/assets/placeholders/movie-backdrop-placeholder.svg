@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Century Cinemax backdrop placeholder</title>
+  <desc id="desc">Wide dark cinema backdrop fallback.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#050505"/>
+      <stop offset=".52" stop-color="#111"/>
+      <stop offset="1" stop-color="#991316"/>
+    </linearGradient>
+    <radialGradient id="r" cx=".75" cy=".3" r=".5">
+      <stop offset="0" stop-color="#FCD23A" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#FCD23A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect width="1920" height="1080" fill="url(#r)"/>
+  <path d="M0 860h1920v220H0z" fill="#050505" opacity=".82"/>
+  <path d="M1180 220h440v250h-440z" fill="#050505" opacity=".18"/>
+  <path d="M1220 528h320v18h-320zm0 52h224v18h-224z" fill="#FCD23A" opacity=".5"/>
+</svg>

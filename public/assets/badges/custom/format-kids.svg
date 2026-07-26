@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="40" viewBox="0 0 124 40" role="img" aria-labelledby="title">
+  <title id="title">Kids</title>
+  <rect width="124" height="40" rx="8" fill="#222"/>
+  <circle cx="22" cy="20" r="7" fill="#FCD23A"/>
+  <text x="70" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#fff">KIDS</text>
+</svg>
